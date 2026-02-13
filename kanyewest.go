@@ -1,15 +1,12 @@
-package kanyewestmodule
+package kanyewest
 
 import (
 	"fmt"
 	"math/rand"
 	"os"
-	"time"
 )
 
 func RandomQuote() {
-	rand.Seed(time.Now().UnixNano())
-
 	quotes := []string{
 		"I hate when I’m on a flight and I wake up with a water bottle next to me like oh great now I gotta be responsible for this water bottle.",
 		"Man … ninjas are kind of cool … I just don’t know any personally.",
